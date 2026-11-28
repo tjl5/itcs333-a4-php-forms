@@ -1,4 +1,3 @@
-// Alhasan Ali – 202403582 – ITCS333 Assignement 4 Submission
 <?php
 declare(strict_types=1);
 
