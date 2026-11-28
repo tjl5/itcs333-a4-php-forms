@@ -1,3 +1,4 @@
+// Alhasan Ali – 202403582 – ITCS333 Assignement 4 Submission
 <?php
 declare(strict_types=1);
 
@@ -56,7 +57,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   <?php if (isset($errors['email'])): ?><span><?= htmlspecialchars($errors['email']) ?></span><?php endif; ?><br>
   <label>Message <textarea name="message"><?= htmlspecialchars($message) ?></textarea></label>
   <?php if (isset($errors['message'])): ?><span><?= htmlspecialchars($errors['message']) ?></span><?php endif; ?><br>
-    
+
   <form method="post" action="index.php">
     <label>Name <input type="text" name="name"></label><br>
     <label>Email <input type="email" name="email"></label><br>
